@@ -1,9 +1,9 @@
-import k from "../kaplayCtx";
+import k from "../kaplayCtx.js";
 
 //Entities
-import { makeSonic } from "../entities/sonic";
-import { makeMotobug } from "../entities/motobug";
-import { makeRing } from "../entities/ring";
+import { makeSonic } from "../entities/sonic.js";
+import { makeMotobug } from "../entities/motobug.js";
+import { makeRing } from "../entities/ring.js";
 
 export default function game() {
   k.setGravity(3000);
